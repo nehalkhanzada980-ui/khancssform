@@ -1,0 +1,67 @@
+#our{
+    text-align: center;
+    color: white;
+    
+}
+#love{
+    background-color: rgb(26, 26, 133);
+    border-color: rgb(55, 144, 173); 
+    border-width: 5px;
+    border-style: solid;
+    margin:50px 200px 50px 200px ;
+    width: 550px;
+    height: 450px;
+}
+form{
+    text-align: center;
+    padding: 50px 50px 50px 50px;
+    
+}
+
+
+p{
+    text-align: center;
+    color: white;
+    text-transform: lowercase;
+    font-weight:light;
+    font-family: arial;
+    padding: 0px 15px 0px 15px;
+}
+#color{
+    background-color: rgb(26,26,133)
+    
+    
+}
+
+#color:hover{
+     background-color: orangered;
+     color: black;
+}
+#uncolor{
+    background-color:rgb(26, 26, 133);
+    color: aqua;
+    border: none;
+    border-bottom:2px solid  rgb(55, 144, 173);  
+    outline: none;
+    width: 450px;
+    color: white;
+}
+#unline{
+    background-color:rgb(26, 26, 133) ;
+    border: none;
+    border-bottom:2px solid  rgb(55, 144, 173);  
+    outline: none;
+    width: 450px;
+    color: white;
+}
+#unlone{
+    background-color: rgb(26, 26, 133);
+    border: none;
+    border-bottom:2px solid  rgb(55, 144, 173);  
+    outline: none;
+    width: 450px;
+    color: white;   
+}
+#color{
+    color: white;
+}
